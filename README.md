@@ -7,9 +7,6 @@ sorting, aggregation, grouping, and conditional queries using a retail dataset.
 ## Dataset
 - Superstore Dataset (CSV)
 
-## Note
-The CSV file could not be uploaded due to system issues during submission.
-
 ## Tools (Planned Usage)
 - MySQL / PostgreSQL
 - MySQL Workbench or any SQL editor
@@ -43,3 +40,7 @@ The CSV file could not be uploaded due to system issues during submission.
 ## Learning Outcome
 This task helped in understanding how SQL is used to analyze data using filtering,
 sorting, and aggregation techniques which are commonly required in data analysis roles.
+
+## Note
+The CSV file could not be uploaded due to system issues during submission.
+
